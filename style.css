@@ -32,6 +32,12 @@
     padding-right: 20px;
 }
 
+.centeredSection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .container{
     display: flex;
     flex-direction: column;
